@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AdoTeam/TALE_HUB_MAIN/refs/heads/main/Mainscript.lua"))()
